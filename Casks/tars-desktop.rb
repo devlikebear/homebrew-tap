@@ -1,9 +1,9 @@
 cask "tars-desktop" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.75.0"
-  sha256 arm:   "4d6a0a5dac0c6b5489d67e09e91fc9ccf5790f1297736ea2a213f26dd062bcf5",
-         intel: "3ee1cad842f7fc9acb268c8bca0737b66384d7e7d77387184072cc76c81849a0"
+  version "0.76.0"
+  sha256 arm:   "e5a12c1f1b27673a9aa8ce5cd4036a245538321dadbc45a6a73c7f95769b34d4",
+         intel: "e7b9253399f366c662a3d1d4746ce2de1f19556c0de3d8ebaaf50be3a7122875"
 
   url "https://github.com/devlikebear/tars/releases/download/v#{version}/tars-desktop_#{version}_darwin_#{arch}.tar.gz"
   name "TARS"
