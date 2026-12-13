@@ -1,15 +1,15 @@
 class Tars < Formula
   desc "Local-first automation runtime written in Go"
   homepage "https://github.com/devlikebear/tars"
-  version "0.78.0"
+  version "0.79.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/devlikebear/tars/releases/download/v0.78.0/tars_0.78.0_darwin_arm64.tar.gz"
-      sha256 "7c8831ab0ec6e26a78479814ef51cb4bb3ce0d2abb5a81aa6f051d1b1d8f1a6d"
+      url "https://github.com/devlikebear/tars/releases/download/v0.79.0/tars_0.79.0_darwin_arm64.tar.gz"
+      sha256 "7359f4a28f50e260083904410a5c5fee8946127b018d534f427ac1bc1b0d195a"
     else
-      url "https://github.com/devlikebear/tars/releases/download/v0.78.0/tars_0.78.0_darwin_amd64.tar.gz"
-      sha256 "95e46145f459c8eaea4e9a74c971c8cdd4104aa6a7290af819b52a505012730d"
+      url "https://github.com/devlikebear/tars/releases/download/v0.79.0/tars_0.79.0_darwin_amd64.tar.gz"
+      sha256 "3b7621ef74dc66d3caf59c02eda0ad7889b6fedc78749fc1f251be3a4161f63f"
     end
   end
 
