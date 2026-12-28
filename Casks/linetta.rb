@@ -1,6 +1,6 @@
 cask "linetta" do
-  version "1.38.0"
-  sha256 "d8f4e352609d246ddde0bb9efe160406398c37410272398ecfdf9cab2e6ecc0c"
+  version "1.38.1"
+  sha256 "37b6242c2db4e772c24b1a8c6a69bd1acfc0eb104dccf2f47875de7bbbb1114e"
 
   url "https://github.com/devlikebear/linetta/releases/download/v#{version}/Linetta-macos.app.tar.gz"
   name "Linetta"
